@@ -1,7 +1,13 @@
 import 'package:flutter/material.dart';
-
+import 'package:firebase_core/firebase_core.dart';
 // Importación relativa del archivo de login modular
 import 'LoginScreen.dart';
+
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp();
+  runApp(const MineriaSmartApp());
+}
 
 /// Clase principal de la aplicación.
 /// Configura el tema oscuro global y define la pantalla de inicio.
