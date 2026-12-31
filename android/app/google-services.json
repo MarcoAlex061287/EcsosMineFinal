@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "339364548234",
+    "project_id": "ecsosmine",
+    "storage_bucket": "ecsosmine.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:339364548234:android:b9c28c5aacc47e7234e773",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrNVfjzvJHqrQai9ygk0C9Kfe53CjP46A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
